@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* 深色模式：占位符与 Quill 工具栏 */
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: rgb(148 163 184);
+}
+
+.dark .ql-toolbar.ql-snow {
+  background: rgb(31 41 55);
+}
+
+.dark .ql-container.ql-snow {
+  background: rgb(17 24 39);
+}
+
+.dark .ql-snow .ql-stroke {
+  stroke: rgb(203 213 225);
+}
+
+.dark .ql-snow .ql-fill {
+  fill: rgb(203 213 225);
+}
+
+.dark .ql-snow .ql-picker {
+  color: rgb(229 231 235);
+}
+
+.dark .ql-snow .ql-picker-options {
+  background: rgb(31 41 55);
+  border-color: rgb(75 85 99);
+}
+
+.dark .ql-snow .ql-picker-item {
+  color: rgb(229 231 235);
+}
